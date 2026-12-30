@@ -1,4 +1,4 @@
-n = int(input("entre nombre : "))
+n = int(input("Table de  : "))
 
 
 for i in range (0,11):

@@ -1,4 +1,3 @@
-'''
 n = int(input("entre la nombre des jours : "))
 somme = 0
 
@@ -6,7 +5,6 @@ for i in range (0,n+1):
     somme += i
 
 print(f"LA somme : {somme}")
-'''
 
 
 N = int(input("entre un nombre des jours : " ))
