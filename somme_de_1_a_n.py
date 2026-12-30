@@ -1,6 +1,5 @@
 n = int(input("entre un nombre : "))
-n=n+1
 somme=0
-for i in range (0,n):
+for i in range (0,n+1):
     somme += i
 print(f"LA somme : {somme}")
